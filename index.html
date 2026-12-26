@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Okon Lawrence. Social content creator and presenter</title>
+<meta name="description" content="Okon Lawrence creates and presents social content for Web3, fintech, tech and education brands. 15.4M views. Video editing, graphic design, hosting and AI storytelling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0b3b2c;--green2:#082c20;--cream:#f7f1e3;--paper:#fbf7ec;--ink:#161a17;--gold:#c9a227;--muted:#5c665f;--line:#ddd2ba;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--green);display:flex;align-items:center;gap:12px}
+.kicker::after{content:"";height:2px;width:44px;background:var(--gold)}
+.kicker.light{color:var(--gold)}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.02}
+h2{font-size:clamp(38px,6vw,64px);margin:18px 0 16px}
+.lede{font-size:clamp(17px,2.2vw,21px);color:#39423c;max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 26px;background:var(--gold);color:#1c1602;font-weight:800;font-size:16px;text-decoration:none;border:2px solid var(--gold)}
+.btn:hover{background:#dcb63a}
+.btn.ghost{background:transparent;color:var(--cream);border-color:rgba(247,241,227,.55)}
+.btn.dark{background:var(--green);border-color:var(--green);color:var(--cream)}
+nav{position:sticky;top:0;z-index:50;background:var(--green2);color:var(--cream)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
+.brand{font-family:Newsreader,serif;font-size:22px;font-weight:700;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--gold)}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{text-decoration:none;font-size:14px;font-weight:600;padding:10px 2px;color:#e8e0ca}
+.navlinks a.hire{background:var(--gold);color:#1c1602;padding:10px 18px;font-weight:800}
+@media(max-width:820px){.navlinks a:not(.hire){display:none}}
+.hero{background:var(--green);color:var(--cream);padding:64px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(52px,8.5vw,104px);margin:22px 0 20px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero .sub{font-size:clamp(18px,2.4vw,23px);color:#e6dec8;max-width:560px}
+.hero .roles{margin:28px 0 8px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#cfe0d4}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 56px}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:min(640px,72vh);object-fit:cover;object-position:center 22%}
+.hero-photo figcaption{position:absolute;left:0;bottom:0;background:var(--gold);color:#1c1602;font-weight:800;font-size:13px;padding:10px 16px}
+.proofbar{border-top:1px solid rgba(247,241,227,.22)}
+.proofbar .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:30px;padding-bottom:34px;gap:20px}
+.proof b{font-family:Newsreader,serif;font-size:clamp(34px,5vw,56px);font-weight:700;display:block;line-height:1;color:#fff}
+.proof span{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#c9d8cc}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:8px}.hero-photo img{height:420px}.proofbar .wrap{grid-template-columns:1fr 1fr}section{padding:60px 0}}
+.ana-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:44px;align-items:start}
+.ana-grid figure{background:#fff;border:1px solid var(--line);padding:14px}
+.ana-grid img{width:100%;height:420px;object-fit:cover;object-position:top}
+.ana-grid figcaption{padding:14px 4px 4px;font-size:15px;color:#39423c}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.fact{border-top:3px solid var(--green);padding-top:16px}
+.fact b{font-family:Newsreader,serif;font-size:34px;display:block}
+.fact span{color:var(--muted);font-size:15px}
+@media(max-width:860px){.ana-grid,.facts{grid-template-columns:1fr}.ana-grid img{height:auto;max-height:520px}}
+.dark{background:var(--green2);color:var(--cream)}
+.dark .lede{color:#d9d2ba}
+.dark h2{color:#fff}
+.host-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;margin-top:44px}
+.host-grid .big img{width:100%;height:560px;object-fit:cover}
+.host-stack{display:grid;gap:22px}
+.host-stack img{width:100%;height:269px;object-fit:cover}
+.host-row{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.host-row img{width:100%;height:320px;object-fit:cover}
+figure.cap{position:relative}
+figure.cap figcaption{position:absolute;left:0;bottom:0;background:rgba(8,44,32,.92);color:var(--cream);font-size:13px;font-weight:700;padding:9px 14px}
+.skillrow{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:38px;font-weight:700;font-size:16px}
+.skillrow span::before{content:"";display:inline-block;width:8px;height:8px;background:var(--gold);margin-right:10px}
+@media(max-width:860px){.host-grid,.host-row{grid-template-columns:1fr}.host-grid .big img{height:400px}.host-stack img,.host-row img{height:300px}}
+.pres-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.pres-grid img{width:100%;height:460px;object-fit:cover;object-position:center 18%}
+@media(max-width:860px){.pres-grid{grid-template-columns:1fr}.pres-grid img{height:420px}}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:40px 0 8px}
+.tool{border-top:3px solid var(--gold);padding-top:16px}
+.tool h3{font-size:19px;margin-bottom:6px}
+.tool p{color:var(--muted);font-size:15px}
+.vid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
+.vcard video,.vcard>img{width:100%;aspect-ratio:9/16;object-fit:cover;background:#0d1512}
+.vcard h3{font-size:18px;margin:14px 0 4px}
+.vcard p{color:var(--muted);font-size:15px}
+.vcard .meta{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-top:8px}
+@media(max-width:960px){.vid-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.vid-grid,.tools{grid-template-columns:1fr}.vcard video,.vcard>img{max-height:78vh}}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.gal button{border:0;padding:0;background:none;cursor:pointer;text-align:left;font-family:inherit}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.gal .wide{grid-column:span 2}
+.gal .wide img{aspect-ratio:8/5}
+.gal .banner{grid-column:span 4}
+.gal .banner img{aspect-ratio:3/1;object-fit:cover}
+.gal figcaption{font-size:14px;font-weight:700;padding:10px 2px 0;color:#e8e0ca}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr}.gal .banner{grid-column:span 2}}
+.bride{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.bride img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+.step{border-top:3px solid var(--green);padding-top:16px}
+.step b{font-family:Newsreader,serif;font-size:22px;display:block;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+.step .n{font-size:13px;font-weight:800;color:#9a7d14;letter-spacing:.18em}
+@media(max-width:860px){.bride,.steps{grid-template-columns:1fr}}
+.concepts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.concept{aspect-ratio:16/10;padding:30px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+.concept .tag{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.concept h3{font-family:Newsreader,serif;font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:600;margin:14px 0 8px}
+.concept p{font-size:14px;opacity:.88}
+.c1{background:#0b3b2c}.c2{background:#1d2a6b}.c3{background:#7a2d12}
+.concept .bar{width:52px;height:5px;background:var(--gold)}
+.note{margin-top:22px;font-size:15px;color:var(--muted);max-width:720px}
+@media(max-width:860px){.concepts{grid-template-columns:1fr}}
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+.method div{background:var(--green);color:var(--cream);padding:28px}
+.method b{font-family:Newsreader,serif;font-size:30px;display:block;color:#fff;margin-bottom:8px}
+.method p{color:#d9d2ba;font-size:15px}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.plan div{border:1px solid var(--line);background:#fff;padding:30px}
+.plan .when{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+.plan h3{font-family:Newsreader,serif;font-size:28px;margin:10px 0}
+.plan p{color:var(--muted);font-size:15px}
+@media(max-width:960px){.method{grid-template-columns:1fr 1fr}.plan{grid-template-columns:1fr}}
+@media(max-width:560px){.method{grid-template-columns:1fr}}
+.exp{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px;margin-top:36px}
+.exp div{border-top:3px solid var(--gold);padding-top:16px}
+.exp b{font-family:Newsreader,serif;font-size:36px;display:block;color:#fff}
+.exp span{color:#d9d2ba;font-size:15px}
+@media(max-width:860px){.exp{grid-template-columns:1fr 1fr}}
+.contact{background:var(--gold);color:#1c1602;padding:96px 0}
+.contact h2{font-size:clamp(46px,8vw,92px)}
+.contact p{font-size:clamp(18px,2.4vw,23px);max-width:620px;margin-bottom:36px}
+.contact .btn{background:var(--green2);border-color:var(--green2);color:var(--cream)}
+.contact .btn.ghost2{background:transparent;border:2px solid #1c1602;color:#1c1602}
+.contact .row{display:flex;flex-wrap:wrap;gap:14px}
+footer{background:var(--green2);color:#c9d8cc;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:space-between;align-items:center}
+footer a{color:var(--cream);font-weight:700;text-decoration:none;padding:8px 0;display:inline-block}
+#lightbox{position:fixed;inset:0;background:rgba(6,20,15,.96);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+#lightbox.open{display:flex}
+#lightbox img{max-height:88vh;max-width:100%;object-fit:contain}
+#lightbox button{position:absolute;top:18px;right:18px;width:52px;height:52px;border:2px solid var(--cream);background:transparent;color:var(--cream);font-size:24px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.mobilebar{display:none}
+@media(max-width:820px){
+.mobilebar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--green2);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));gap:12px}
+.mobilebar a{flex:1;text-align:center;min-height:50px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;font-size:16px}
+.mobilebar .m-email{background:var(--gold);color:#1c1602}
+.mobilebar .m-link{border:2px solid var(--cream);color:var(--cream)}
+body{padding-bottom:78px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#top">Okon Lawrence<span>.</span></a>
+<div class="navlinks"><a href="#proof">Proof</a><a href="#hosting">Hosting</a><a href="#video">Video</a><a href="#design">Design</a><a href="#ai-story">AI stories</a><a class="hire" href="#contact">Hire me</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="wrap"><div class="hero-grid">
+<div>
+<p class="kicker light">Social content creator and presenter</p>
+<h1>Complex products.<br><em>Clear stories.</em></h1>
+<p class="sub">I make people stop, understand and act. Content for Web3, fintech, tech and education brands, presented on camera, edited for retention and measured with real analytics.</p>
+<p class="roles">Presenter &nbsp;·&nbsp; Video editor &nbsp;·&nbsp; Graphic designer &nbsp;·&nbsp; AI storyteller</p>
+<div class="hero-cta"><a class="btn" href="mailto:codedbusiness72@gmail.com?subject=Portfolio%20enquiry%20for%20Okon%20Lawrence">HIRE ME</a><a class="btn ghost" href="#video">WATCH THE WORK</a></div>
+</div>
+<figure class="hero-photo"><img data-asset-src="assets/a01.txt" alt="Okon Lawrence speaking into a microphone while hosting a live panel" fetchpriority="high"><figcaption>Hosting live at The Creative Initiative Podcast</figcaption></figure>
+</div></div>
+<div class="proofbar"><div class="wrap">
+<div class="proof"><b data-count="15.4" data-suffix="M">15.4M</b><span>Views generated</span></div>
+<div class="proof"><b data-count="1.7" data-suffix="M">1.7M</b><span>Engagement</span></div>
+<div class="proof"><b data-count="52.6" data-suffix="K">52.6K</b><span>New followers</span></div>
+<div class="proof"><b>21 days</b><span>Posting streak</span></div>
+</div></div>
+</header>
+
+<section id="proof"><div class="wrap">
+<p class="kicker">The proof</p>
+<h2>Numbers first.<br>Opinions later.</h2>
+<p class="lede">One account. One story led content system. 15.4M views, 1.7M engagement and 52.6K new followers, with story as the strongest format. The screenshots below carry no page name, by design.</p>
+<div class="ana-grid">
+<figure><img data-asset-src="assets/a02.txt" alt="Analytics screenshot showing 15.4 million views, 1.7 million engagement and 52.6 thousand new followers" loading="lazy"><figcaption><b>15.4M views.</b> 1.7M engagement. 52.6K new followers.</figcaption></figure>
+<figure><img data-asset-src="assets/a03.txt" alt="Analytics chart of total views climbing past 15 million" loading="lazy"><figcaption><b>The climb.</b> Total views growth across the run.</figcaption></figure>
+<figure><img data-asset-src="assets/a04.txt" alt="Viral story post with 50.3 thousand likes, 25.7 thousand comments and 9,831 shares" loading="lazy"><figcaption><b>One story post.</b> 50.3K likes, 25.7K comments, 9,831 shares.</figcaption></figure>
+</div>
+<div class="facts">
+<div class="fact"><b>Story wins</b><span>Story was the strongest format, so the system leans into narrative hooks, tension and payoff.</span></div>
+<div class="fact"><b>21 day streak</b><span>Consistency is a strategy. Daily publishing, daily reading of the numbers, daily adjustment.</span></div>
+<div class="fact"><b>3,936 followers</b><span>On LinkedIn, grown organically with the same hook first, proof led approach.</span></div>
+</div>
+</div></section>
+
+<section class="dark" id="hosting"><div class="wrap">
+<p class="kicker light">Hosting and live conversation</p>
+<h2>Give me a mic.<br>I will hold the room.</h2>
+<p class="lede">Podcast panels, live stages, Spaces and livestream interviews. I prepare the questions, keep the energy up, pull the best answers out of guests and turn one conversation into a week of clips.</p>
+<div class="host-grid">
+<figure class="cap big"><img data-asset-src="assets/a05.txt" alt="Okon Lawrence hosting a panel conversation from a red sofa on stage" loading="lazy"><figcaption>Live panel hosting</figcaption></figure>
+<div class="host-stack">
+<figure class="cap"><img data-asset-src="assets/a06.txt" alt="Wide shot of a podcast panel hosted by Okon Lawrence" loading="lazy"><figcaption>The Creative Initiative Podcast</figcaption></figure>
+<figure class="cap"><img data-asset-src="assets/a07.txt" alt="Okon Lawrence in conversation with podcast guests" loading="lazy"><figcaption>Guest interviews</figcaption></figure>
+</div></div>
+<div class="host-row">
+<figure class="cap"><img data-asset-src="assets/a08.txt" alt="Audience watching a live session" loading="lazy"><figcaption>Live audience</figcaption></figure>
+<figure class="cap"><img data-asset-src="assets/a09.txt" alt="Audience engaged during a live event" loading="lazy"><figcaption>Rooms that stay</figcaption></figure>
+<figure class="cap"><img data-asset-src="assets/a10.txt" alt="Okon Lawrence presenting in a suit" loading="lazy"><figcaption>Stage ready</figcaption></figure>
+</div>
+<div class="skillrow"><span>X Spaces</span><span>Livestreams</span><span>Podcast interviews</span><span>Panel moderation</span><span>Clip extraction</span></div>
+</div></section>
+
+<section id="presenter"><div class="wrap">
+<p class="kicker">Presenter and production</p>
+<h2>On camera.<br>Behind the camera.</h2>
+<p class="lede">I present to camera, direct the shoot and finish the edit. One person, full pipeline, no hand offs lost in translation.</p>
+<div class="pres-grid">
+<figure class="cap"><img data-asset-src="assets/a11.txt" alt="Okon Lawrence presenting to camera in an office studio" loading="lazy"><figcaption>Talking head presenter</figcaption></figure>
+<figure class="cap"><img data-asset-src="assets/a12.txt" alt="Okon Lawrence recording a piece to camera on a sofa set" loading="lazy"><figcaption>Piece to camera</figcaption></figure>
+<figure class="cap"><img data-asset-src="assets/a13.txt" alt="Behind the scenes of a video production with lights and camera" loading="lazy"><figcaption>Production set</figcaption></figure>
+</div>
+<div class="vid-grid" style="grid-template-columns:1fr;max-width:430px">
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a14.txt" data-asset-src="assets/a15.txt"></video><h3>Storytelling on camera</h3><p>A full story, told straight to lens. Hook, tension, payoff.</p><p class="meta">118 seconds · Presenter</p></article>
+</div>
+</div></section>
+
+<section id="video" style="background:var(--cream)"><div class="wrap">
+<p class="kicker">Video editing</p>
+<h2>Five years of cuts<br>that keep people watching.</h2>
+<p class="lede">40+ commercial projects. Hooks in the first three seconds, pacing that never drags, captions built for silent scrolling, sound and colour finished properly.</p>
+<div class="tools">
+<div class="tool"><h3>CapCut, Premiere Pro, DaVinci Resolve</h3><p>Fast turnaround short form in CapCut. Full post production, colour and sound in Premiere Pro and DaVinci Resolve.</p></div>
+<div class="tool"><h3>Hooks, pacing, captions</h3><p>Pattern interrupts, tight cuts, burned in captions and retention editing for Reels, TikTok, Shorts and ads.</p></div>
+<div class="tool"><h3>Motion graphics and thumbnails</h3><p>Animated text, lower thirds, product callouts and thumbnails designed to earn the click.</p></div>
+</div>
+<div class="vid-grid">
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a16.txt" data-asset-src="assets/a17.txt"></video><h3>Demo reel</h3><p>The short version of everything on this page.</p><p class="meta">68 seconds</p></article>
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a18.txt" data-asset-src="assets/a19.txt"></video><h3>On camera</h3><p>Presenter delivery, straight to lens.</p><p class="meta">63 seconds</p></article>
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a20.txt" data-asset-src="assets/a21.txt"></video><h3>Direct response ad</h3><p>Product story, offer and call to action in one tight cut.</p><p class="meta">44 seconds · Ad</p></article>
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a22.txt" data-asset-src="assets/a23.txt"></video><h3>Skills video</h3><p>Editing, design, AI and analytics in one walkthrough.</p><p class="meta">109 seconds</p></article>
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a24.txt" data-asset-src="assets/a25.txt"></video><h3>Paid to Pretend, Episode 1</h3><p>AI short story series. The night nanny.</p><p class="meta">2 minutes · AI story</p></article>
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a26.txt" data-asset-src="assets/a27.txt"></video><h3>The Christmas Card</h3><p>Short film built with CapCut AI, start to finish.</p><p class="meta">60 seconds · AI film</p></article>
+</div>
+<p style="margin-top:36px"><a class="btn dark" href="https://drive.google.com/drive/folders/14aJeYobbXJoq2hNtai-0Z1qmRfZeqXOs" target="_blank" rel="noopener">Full video portfolio on Drive</a></p>
+</div></section>
+
+<section class="dark" id="design"><div class="wrap">
+<p class="kicker light">Graphic design</p>
+<h2>One striking picture.<br>Few words. No noise.</h2>
+<p class="lede">Social graphics, carousels, thumbnails and brand series in Figma. Flat colour, editorial type and a hook you can read at scroll speed. Tap any piece to see it full size.</p>
+<div class="gal">
+<button type="button" data-asset-full="assets/a28.txt" class="wide"><img data-asset-src="assets/a29.txt" alt="sabi. education poster series, six posters on curiosity, confidence, kindness, courage, focus and dreams" loading="lazy"><figcaption>sabi. Education series, six posters</figcaption></button>
+<button type="button" data-asset-full="assets/a30.txt"><img data-asset-src="assets/a31.txt" alt="Poster: confident ai can still lie" loading="lazy"><figcaption>Confident AI</figcaption></button>
+<button type="button" data-asset-full="assets/a32.txt"><img data-asset-src="assets/a33.txt" alt="Poster: your first 3 seconds decide everything" loading="lazy"><figcaption>First 3 seconds</figcaption></button>
+<button type="button" data-asset-full="assets/a34.txt"><img data-asset-src="assets/a35.txt" alt="Poster: 5,000 ai answers taught me this" loading="lazy"><figcaption>5,000 AI answers</figcaption></button>
+<button type="button" data-asset-full="assets/a36.txt"><img data-asset-src="assets/a37.txt" alt="Poster: ai wrote it, who checked it" loading="lazy"><figcaption>AI wrote it. Who checked it?</figcaption></button>
+<button type="button" data-asset-full="assets/a38.txt"><img data-asset-src="assets/a39.txt" alt="Poster: let ai do the typing, you keep the deciding" loading="lazy"><figcaption>Automate the boring</figcaption></button>
+<button type="button" data-asset-full="assets/a40.txt"><img data-asset-src="assets/a41.txt" alt="Poster: your customers already wrote your ad" loading="lazy"><figcaption>Customers wrote your ad</figcaption></button>
+<button type="button" data-asset-full="assets/a42.txt"><img data-asset-src="assets/a43.txt" alt="Poster: ai drafts fast, trust ships slow" loading="lazy"><figcaption>AI drafts fast. Trust ships slow.</figcaption></button>
+<button type="button" data-asset-full="assets/a44.txt"><img data-asset-src="assets/a45.txt" alt="Poster: you slept, the sale left" loading="lazy"><figcaption>You slept</figcaption></button>
+<button type="button" data-asset-full="assets/a46.txt" class="wide"><img data-asset-src="assets/a47.txt" alt="Carousel design contact sheet" loading="lazy"><figcaption>Carousel system</figcaption></button>
+<button type="button" data-asset-full="assets/a48.txt" class="wide"><img data-asset-src="assets/a49.txt" alt="Forge HQ static ad designs" loading="lazy"><figcaption>Forge HQ statics</figcaption></button>
+<button type="button" data-asset-full="assets/a50.txt" class="banner"><img data-asset-src="assets/a51.txt" alt="X profile banner design: Confident is not Correct" loading="lazy"><figcaption>X banner</figcaption></button>
+</div>
+</div></section>
+
+<section id="ai-story"><div class="wrap">
+<p class="kicker">AI video and short story generation</p>
+<h2>Same character.<br>Every scene. Every episode.</h2>
+<p class="lede">I build AI short stories end to end: concept, consistent characters, scene prompts, AI motion, voice, captions and cliffhanger editing. The bride below stays the same person across four scenes. That consistency is the hard part, and it is the point.</p>
+<div class="bride">
+<img data-asset-src="assets/a52.txt" alt="AI generated bride character holding a letter in a dressing room" loading="lazy">
+<img data-asset-src="assets/a53.txt" alt="The same AI bride character walking down the aisle" loading="lazy">
+<img data-asset-src="assets/a54.txt" alt="The same AI bride character at the altar" loading="lazy">
+<img data-asset-src="assets/a55.txt" alt="The same AI bride character on a terrace at dusk" loading="lazy">
+</div>
+<div class="steps">
+<div class="step"><span class="n">01</span><b>Story first</b><p>Hook, protagonist, antagonist, cliffhanger. Written before a single frame is generated.</p></div>
+<div class="step"><span class="n">02</span><b>Character lock</b><p>Reference sheets and prompt discipline so faces, outfits and worlds stay consistent.</p></div>
+<div class="step"><span class="n">03</span><b>Motion and voice</b><p>AI motion clips, voiceover, sound design and captions assembled into one episode.</p></div>
+<div class="step"><span class="n">04</span><b>Edit for retention</b><p>Paid to Pretend Episodes 1 and 2, plus The Christmas Card film made with CapCut AI.</p></div>
+</div>
+<div class="vid-grid" style="grid-template-columns:repeat(2,1fr);max-width:760px">
+<article class="vcard"><video controls preload="none" playsinline data-asset-poster="assets/a56.txt" data-asset-src="assets/a57.txt"></video><h3>Paid to Pretend, Episode 2</h3><p>The 18th birthday. Live motion cut.</p><p class="meta">2 minutes · AI story</p></article>
+<article class="vcard"><img data-asset-src="assets/a58.txt" alt="Thumbnail artwork for The Christmas Card AI short film" loading="lazy"><h3>The Christmas Card</h3><p>Thumbnail and key art for the CapCut AI film above.</p><p class="meta">Key art</p></article>
+</div>
+</div></section>
+
+<section style="background:var(--cream)" id="concepts"><div class="wrap">
+<p class="kicker">Web3 and fintech</p>
+<h2>Hard topics,<br>told simply.</h2>
+<p class="lede">Wallets, crypto fees, stablecoins. The format I would bring to your product: one clear promise per video, plain language, proof on screen.</p>
+<div class="concepts">
+<div class="concept c1"><span class="tag">Concept sample</span><div><div class="bar"></div><h3>Your wallet is not a bank.</h3><p>Self custody in 60 seconds, without the fear.</p></div></div>
+<div class="concept c2"><span class="tag">Concept sample</span><div><div class="bar"></div><h3>Crypto fees, explained.</h3><p>Why sending money costs what it costs.</p></div></div>
+<div class="concept c3"><span class="tag">Concept sample</span><div><div class="bar"></div><h3>Stablecoins in 60 seconds.</h3><p>What holds the peg, and what can break it.</p></div></div>
+</div>
+<p class="note">Honest label: these three are concept samples created for this portfolio, not past client work. The hosting, editing, design and analytics proof on this page is real work.</p>
+</div></section>
+
+<section id="method"><div class="wrap">
+<p class="kicker">Analytics method</p>
+<h2>Every post has a job.</h2>
+<p class="lede">LinkedIn Analytics, X Analytics, YouTube Studio, TikTok Analytics and Meta Business Suite. I read retention, shares and profile actions weekly, then double down on what the audience already proved it wants.</p>
+<div class="method">
+<div><b>Hook</b><p>First three seconds earn the next thirty. No hook, no audience.</p></div>
+<div><b>Story</b><p>Tension, a person, a payoff. Story was the strongest format in the 15.4M run.</p></div>
+<div><b>Value</b><p>One useful idea per post, stated plainly enough to share.</p></div>
+<div><b>Business</b><p>Every series points somewhere: follows, signups, sales, calls.</p></div>
+</div>
+</div></section>
+
+<section class="dark" id="experience"><div class="wrap">
+<p class="kicker light">Experience</p>
+<h2>Creator. Editor.<br>Evaluator.</h2>
+<div class="exp">
+<div><b>5 years</b><span>Video editing and post production</span></div>
+<div><b>4 years</b><span>Social media content and growth</span></div>
+<div><b>40+</b><span>Commercial projects delivered</span></div>
+<div><b>5,000+</b><span>AI outputs evaluated for quality</span></div>
+<div><b>98%+</b><span>Quality compliance in AI evaluation</span></div>
+<div><b>3,936</b><span>LinkedIn followers, grown organically</span></div>
+</div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+<p class="kicker">First 30 days</p>
+<h2>Hire me. Here is<br>month one.</h2>
+<div class="plan">
+<div><span class="when">Days 1 to 7</span><h3>Audit and angles</h3><p>Review your analytics, competitors and best performing posts. Leave with a hook bank and three content pillars.</p></div>
+<div><span class="when">Days 8 to 21</span><h3>Publish and learn</h3><p>Daily short form, one live session or Space, thumbnails and graphics in one consistent system. Numbers reviewed weekly.</p></div>
+<div><span class="when">Days 22 to 30</span><h3>Double down</h3><p>Scale the formats that won, cut the ones that did not, and present a clear report with next month mapped.</p></div>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<p class="kicker" style="color:#1c1602">Let us work</p>
+<h2>Your next hire can present it, film it, design it and grow it.</h2>
+<p>Remote. I adjust my hours to overlap your team. Send the role, the product or the brief, and I will reply with ideas, not just a CV.</p>
+<div class="row">
+<a class="btn" href="mailto:codedbusiness72@gmail.com?subject=Portfolio%20enquiry%20for%20Okon%20Lawrence">EMAIL ME TO START</a>
+<a class="btn ghost2" href="https://www.linkedin.com/in/lawrenceokon" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn ghost2" href="https://x.com/Kingleo_72" target="_blank" rel="noopener">X</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<span>Okon Lawrence. Social content creator and presenter.</span>
+<span><a href="mailto:codedbusiness72@gmail.com">codedbusiness72@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/lawrenceokon" target="_blank" rel="noopener">linkedin.com/in/lawrenceokon</a> &nbsp;·&nbsp; <a href="https://x.com/Kingleo_72" target="_blank" rel="noopener">x.com/Kingleo_72</a></span>
+</div></footer>
+
+<div class="mobilebar"><a class="m-email" href="mailto:codedbusiness72@gmail.com?subject=Portfolio%20enquiry%20for%20Okon%20Lawrence">Email me</a><a class="m-link" href="https://www.linkedin.com/in/lawrenceokon" target="_blank" rel="noopener">LinkedIn</a></div>
+<div id="lightbox" role="dialog" aria-label="Design preview">
+<button type="button" id="lb-close" aria-label="Close preview">×</button>
+<img id="lb-img" alt="Design preview, full size">
+</div>
+
+<script>
+(function(){
+var vids=document.querySelectorAll('video');
+vids.forEach(function(v){v.addEventListener('play',function(){vids.forEach(function(o){if(o!==v)o.pause();});});});
+var lb=document.getElementById('lightbox'),lbi=document.getElementById('lb-img');
+document.querySelectorAll('[data-full]').forEach(function(b){b.addEventListener('click',function(){lbi.src=b.getAttribute('data-full');lb.classList.add('open');});});
+function close(){lb.classList.remove('open');lbi.removeAttribute('src');}
+document.getElementById('lb-close').addEventListener('click',close);
+lb.addEventListener('click',function(e){if(e.target===lb)close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('[data-count]').forEach(function(el){
+if(reduced)return;
+var target=parseFloat(el.getAttribute('data-count')),suffix=el.getAttribute('data-suffix')||'',start=null;
+function tick(t){if(!start)start=t;var p=Math.min((t-start)/1400,1);el.textContent=(target*(1-Math.pow(1-p,3))).toFixed(1)+suffix;if(p<1)requestAnimationFrame(tick);else el.textContent=target.toFixed(1)+suffix;}
+requestAnimationFrame(tick);
+});
+})();
+</script>
+<p style="text-align:center;padding:18px;font-size:13px">Video previews show the first 15 seconds. Full portfolio PDF is linked above.</p><script>
+document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelectorAll('[data-asset-src],[data-asset-poster],[data-asset-full]').forEach(async el=>{
+  for(const kind of ['src','poster','full']){
+   const path=el.dataset['asset'+kind[0].toUpperCase()+kind.slice(1)];
+   if(!path) continue;
+   try{const uri=await (await fetch(path)).text(); if(kind==='full') el.dataset.full=uri; else el[kind]=uri;}catch(e){}
+  }
+ });
+});
+</script></body>
+</html>
